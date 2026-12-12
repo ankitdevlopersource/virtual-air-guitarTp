@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Virtual Air Guitar</string>
+    <string name="title_activity_main">Virtual Air Guitar</string>
+    <string name="package_name">com.ankityadav.virtualairguitar</string>
+    <string name="custom_url_scheme">com.ankityadav.virtualairguitar</string>
+</resources>

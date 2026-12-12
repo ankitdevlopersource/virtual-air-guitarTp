@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#060911"/>
+  <rect x="16" y="16" width="480" height="480" rx="96" stroke="#1E293B" stroke-width="4"/>
+  <path d="M112 296C148 212 184 212 220 296C256 380 292 132 328 244C352 318 376 268 400 216" stroke="url(#waveGrad)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="152" cy="176" r="24" fill="#06B6D4"/>
+  <circle cx="360" cy="176" r="24" fill="#D946EF"/>
+  <path d="M256 96V416" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="4" stroke-dasharray="10 10"/>
+  <defs>
+    <linearGradient id="waveGrad" x1="112" y1="256" x2="400" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#D946EF"/>
+    </linearGradient>
+  </defs>
+</svg>

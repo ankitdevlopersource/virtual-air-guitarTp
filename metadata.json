@@ -1,0 +1,6 @@
+{
+  "name": "Virtual Air Guitar",
+  "description": "Move Your Hands. Create Your Music. Two-hand AI gesture controlled virtual musical instrument by Ankit Yadav.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
